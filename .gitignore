@@ -1,0 +1,13 @@
+# Build artifacts
+*.o
+c-compiler
+
+# Editor/OS files
+*.swp
+*.swo
+*~
+.DS_Store
+.vscode/
+
+# Documentation
+PROJECT_DOCUMENTATION.txt
